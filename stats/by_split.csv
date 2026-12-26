@@ -1,0 +1,4 @@
+split,FAKE,REAL
+test,2686,2686
+train,8584,8506
+validation,1469,1547
