@@ -4,16 +4,9 @@ FreshHeadlines is a balanced dataset for **binary fake news headline classificat
 
 This dataset accompanies the paper:
 
-> *HeadSift: A Source-Controlled and Time-Split Evaluation Framework for Transformer-Based Fake News Headline Detection on FreshHeadlines* (under review).
+> *HeadSift: A Source-Controlled and Time-Split Evaluation Framework for Transformer-Based Fake News Headline Detection on FreshHeadlines* (under double-blind review).
 
----
-
-## Authors
-
-| Name | Role | Email |
-|---|---|---|
-| **Mohammed Riachat Rahat** | Built the dataset (collection, cleaning, labelling and checking) | riachatrahat@gmail.com |
-| **Nafees Al Mahadi** | Helped refine and finalize the dataset | nafeesalmahadi007@gmail.com |
+Author names and contact details are hidden during review. They will be added after the review process ends.
 
 ---
 
@@ -86,7 +79,7 @@ Any training or validation item whose normalized text also appears in the test s
 
 1. **Collection (61,574 rows).** REAL items are headlines from The New York Times, The Guardian and a few RSS feeds. Fact-checked claims were collected through Google Fact Check.
 2. **Labels.** A claim rated "True" by a fact-checker is labelled REAL. A claim rated false, altered or misleading is labelled FAKE. Newspaper headlines are labelled REAL.
-3. **Cleaning (50,750 unique rows).** We filtered by language, length and date and removed duplicates and items with conflicting labels.
+3. **Cleaning (50,750 unique rows).** We filtered by language, length and date. We then removed duplicates and items with conflicting labels.
 4. **Balancing (25,478 rows).** We sampled equal REAL and FAKE counts (12,739 each).
 5. **Time split.** Train and validation from 2024–2025 and test from 2026 only.
 6. **Label check.** We compared 146 rows by hand with their source pages. All 146 agreed with their labels.
@@ -119,10 +112,9 @@ mixed_test = test[test.type == "fact-check"]
 
 ## Terms of use
 
-- **Permission is required.** This dataset may not be used, copied or shared without written permission from the authors. To ask for permission, please email both authors with your name, your institution and how you plan to use the data.
 - **Reviewers** of the paper above may download and use the data only to check the paper's results.
+- **Any other use** needs written permission from the authors. Contact details will be added here after the review process ends.
 - **Headline text and URLs** belong to their original publishers and fact-checkers. Any permitted use must also follow each publisher's terms.
-- If you are a rights holder and want an item removed, please open an issue.
 
 See `LICENSE` for the full terms.
 
@@ -130,20 +122,4 @@ See `LICENSE` for the full terms.
 
 ## Citation
 
-If you use FreshHeadlines with permission, please cite:
-
-```bibtex
-@misc{freshheadlines2027,
-  title  = {HeadSift: A Source-Controlled and Time-Split Evaluation Framework for Transformer-Based Fake News Headline Detection on FreshHeadlines},
-  author = {Rahat, Mohammed Riachat and Al Mahadi, Nafees},
-  year   = {2027},
-  note   = {Under review}
-}
-```
-
----
-
-## Contact
-
-- Mohammed Riachat Rahat: riachatrahat@gmail.com
-- Nafees Al Mahadi: nafeesalmahadi007@gmail.com
+Citation details will be added after the review process ends.
