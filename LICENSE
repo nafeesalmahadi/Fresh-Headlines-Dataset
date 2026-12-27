@@ -1,11 +1,9 @@
 FreshHeadlines dataset
-Copyright (c) 2026 Mohammed Riachat Rahat and Nafees Al Mahadi
-All rights reserved.
+Copyright (c) 2026 Authors All rights reserved.
 
 1. Permission required
    No part of this dataset may be used, copied, changed or shared, in whole
-   or in part, without written permission from both authors. Requests can be
-   sent to riachatrahat@gmail.com and nafeesalmahadi007@gmail.com.
+   or in part, without written permission from both authors.
 
 2. Review use
    Reviewers of the paper "HeadSift: A Source-Controlled and Time-Split
@@ -13,14 +11,4 @@ All rights reserved.
    FreshHeadlines" may download and use the dataset only to check the results
    reported in that paper.
 
-3. Third-party content
-   Headline text and URLs belong to their original publishers and
-   fact-checkers. Any permitted use must also follow the terms of use of each
-   original publisher. Rights holders who want an item removed can open an
-   issue in this repository.
 
-4. Citation
-   Any permitted use must cite the paper listed in README.md.
-
-5. No warranty
-   The dataset is provided "as is" without any warranty.
